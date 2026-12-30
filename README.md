@@ -2,9 +2,9 @@
 
 A shared player for music, videos and live television during group calls.
 
-## Edition 1
+## Edition 2
 
-Media search · Group playback · Music queue · Music sources · Live television · Video bookmarks · Screen sharing · Multi-screen preview
+Music sources
 
 ## Features
 
