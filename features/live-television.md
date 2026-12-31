@@ -2,4 +2,4 @@
 
 Pairs channel browsing with listings for shows on the air.
 
-Last updated in edition 1.
+Last updated in edition 3.

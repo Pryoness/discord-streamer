@@ -1,5 +1,11 @@
 # Editions
 
+## Discord Streamer · Edition 3
+
+Updated features
+
+- **Live television** — Pairs channel browsing with listings for shows on the air.
+
 ## Discord Streamer · Edition 2
 
 Updated features
