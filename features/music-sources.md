@@ -2,4 +2,4 @@
 
 Matches song requests to supported players and opens the chosen track.
 
-Last updated in edition 2.
+Last updated in edition 8.
