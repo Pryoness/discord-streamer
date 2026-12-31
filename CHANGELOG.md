@@ -1,5 +1,11 @@
 # Editions
 
+## Discord Streamer · Edition 9
+
+Updated features
+
+- **Video bookmarks** — Remembers a stopping point so viewers can resume a show or play it again.
+
 ## Discord Streamer · Edition 8
 
 Updated features
