@@ -2,9 +2,9 @@
 
 A shared player for music, videos and live television during group calls.
 
-## Edition 11
+## Edition 12
 
-Media search · Music queue
+Media search
 
 ## Features
 

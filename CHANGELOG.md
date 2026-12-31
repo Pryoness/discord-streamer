@@ -1,5 +1,11 @@
 # Editions
 
+## Discord Streamer · Edition 12
+
+Updated features
+
+- **Media search** — Shows progress on one video message with controls to rewind, pause and skip ahead, then resumes when the pause reaction is removed.
+
 ## Discord Streamer · Edition 11
 
 Updated features
