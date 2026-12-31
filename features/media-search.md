@@ -1,5 +1,5 @@
 # Media search
 
-Organizes matching titles into pages so a group can browse a long list of choices.
+Adds emoji controls for pausing, resuming, rewinding, skipping forward and stopping video playback.
 
-Last updated in edition 5.
+Last updated in edition 6.

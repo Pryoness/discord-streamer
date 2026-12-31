@@ -2,15 +2,15 @@
 
 A shared player for music, videos and live television during group calls.
 
-## Edition 5
+## Edition 6
 
-Media search
+Media search · Music queue
 
 ## Features
 
 ### Media search
 
-Organizes matching titles into pages so a group can browse a long list of choices.
+Adds emoji controls for pausing, resuming, rewinding, skipping forward and stopping video playback.
 
 ### Group playback
 

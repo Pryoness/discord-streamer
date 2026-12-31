@@ -1,5 +1,12 @@
 # Editions
 
+## Discord Streamer · Edition 6
+
+Updated features
+
+- **Media search** — Adds emoji controls for pausing, resuming, rewinding, skipping forward and stopping video playback.
+- **Music queue** — Keeps tracks in order between sessions and gives each group its own volume control.
+
 ## Discord Streamer · Edition 5
 
 Updated features
