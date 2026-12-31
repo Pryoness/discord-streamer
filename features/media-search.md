@@ -1,5 +1,5 @@
 # Media search
 
-Adds emoji controls for pausing, resuming, rewinding, skipping forward and stopping video playback.
+Shows progress on one video message with controls to rewind, pause and skip ahead, then resumes when the pause reaction is removed.
 
-Last updated in edition 6.
+Last updated in edition 11.

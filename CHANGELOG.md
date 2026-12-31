@@ -1,5 +1,12 @@
 # Editions
 
+## Discord Streamer · Edition 11
+
+Updated features
+
+- **Media search** — Shows progress on one video message with controls to rewind, pause and skip ahead, then resumes when the pause reaction is removed.
+- **Music queue** — Keeps tracks in order between sessions and gives each group its own volume control.
+
 ## Discord Streamer · Edition 10
 
 Updated features

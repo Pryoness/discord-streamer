@@ -2,15 +2,15 @@
 
 A shared player for music, videos and live television during group calls.
 
-## Edition 10
+## Edition 11
 
-Music sources
+Media search · Music queue
 
 ## Features
 
 ### Media search
 
-Adds emoji controls for pausing, resuming, rewinding, skipping forward and stopping video playback.
+Shows progress on one video message with controls to rewind, pause and skip ahead, then resumes when the pause reaction is removed.
 
 ### Group playback
 
