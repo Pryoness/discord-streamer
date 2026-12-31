@@ -1,5 +1,11 @@
 # Editions
 
+## Discord Streamer · Edition 5
+
+Updated features
+
+- **Media search** — Organizes matching titles into pages so a group can browse a long list of choices.
+
 ## Discord Streamer · Edition 4
 
 Updated features
