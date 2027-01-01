@@ -1,5 +1,11 @@
 # Editions
 
+## Discord Streamer · Edition 13
+
+Updated features
+
+- **Music sources** — Matches song requests to supported players and opens the chosen track.
+
 ## Discord Streamer · Edition 12
 
 Updated features
