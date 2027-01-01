@@ -2,9 +2,9 @@
 
 A shared player for music, videos and live television during group calls.
 
-## Edition 17
+## Edition 18
 
-Media search
+Video bookmarks
 
 ## Features
 
